@@ -1,4 +1,3 @@
-#Gregory Mertens
 #10/15/2025
 #A program to create a dictionary of names and birth dates.
 #This program has not been copied from anyone or any other source.
@@ -134,5 +133,6 @@ while True:
     
 
     
+
 
 
